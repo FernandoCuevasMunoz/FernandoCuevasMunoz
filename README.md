@@ -1,6 +1,6 @@
 # 👋 Hola, soy Fernando Cuevas
 
-Profesional del área tecnológica con más de 15 años de experiencia en telecomunicaciones y proyectos de energía.  
+Profesional del área tecnológica en telecomunicaciones y proyectos de energía.  
 Actualmente enfocado en el desarrollo de software, fortaleciendo habilidades en **Java y programación**.
 
 Mi experiencia combina **ingeniería, gestión de proyectos y resolución técnica**, participando en la ejecución de proyectos complejos en entornos exigentes.
