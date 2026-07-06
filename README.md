@@ -1,97 +1,142 @@
 # 👋 Hola, soy Fernando Cuevas
 
-Profesional del área tecnológica en telecomunicaciones y proyectos de energía.  
-Actualmente enfocado en el desarrollo de software, fortaleciendo habilidades en **Java y programación**.
+## Backend Java Developer | Full Stack Developer | AI-Assisted Software Development
 
-Mi experiencia combina **ingeniería, gestión de proyectos y resolución técnica**, participando en la ejecución de proyectos complejos en entornos exigentes.
+Soy desarrollador de software especializado en Backend con Java y Spring Boot, con experiencia desarrollando aplicaciones Full Stack utilizando React, PostgreSQL y Docker.
 
----
-
-## 👨‍💻 Enfoque Actual
-
-- Formación en **Desarrollo Java** (Generation Chile)
-- Desarrollo de habilidades en programación
-- Aprendizaje continuo en análisis de datos y automatización
-- Construcción de proyectos para portafolio en GitHub
+Durante más de 15 años lideré proyectos técnicos de infraestructura y telecomunicaciones. Hoy aplico esa experiencia en el desarrollo de software, construyendo aplicaciones modernas, escalables y apoyadas por metodologías de Ingeniería de Software Asistida por IA.
 
 ---
 
-## 🛠 Habilidades Técnicas
+# 🚀 Tecnologías
 
-### Programación
-- Java *(en formación)*
-- Python *(nivel básico)*
+### Backend
 
-### Datos y Herramientas
-- Power BI
-- Excel
-- MS Project
-- Zoho Projects
-- SAP
-- Asana
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- REST APIs
+- Maven
 
-### Ingeniería y Técnico
-- Infraestructura de telecomunicaciones
-- Sistemas de energía (AC/DC)
-- Diseño de sitios de energía renovable
-- Control técnico de proyectos
-- Conectividad y redes
+### Frontend
 
----
+- React
+- JavaScript
+- TypeScript
+- HTML5
+- CSS3
+- Bootstrap
+- Tailwind CSS
 
-## 💼 Experiencia Profesional
+### Bases de Datos
 
-### ⚡ Project Manager – Proyectos de Energía  
-**Ing. Caro y Caro | MACS Chile Partners**
+- PostgreSQL
+- MySQL
+- H2
 
-Liderazgo y ejecución de proyectos de energía para clientes del área de telecomunicaciones, incluyendo soluciones de energía renovable y sistemas eléctricos.
+### Cloud & DevOps
 
-Responsabilidades principales:
-- Planificación y ejecución de proyectos
-- Coordinación de equipos y recursos
-- Control técnico de proyectos
-- Optimización de costos e inventarios
-- Gestión documental y cumplimiento normativo
+- Docker
+- Vercel
+- Render
+- Neon
+- Cloudinary
 
----
+### Herramientas
 
-## 🎓 Formación
+- Git
+- GitHub
+- Postman
+- IntelliJ IDEA
+- Visual Studio Code
 
-- **Técnico Nivel Superior en Telecomunicaciones y Conectividad de Redes**  
-  INACAP – Santiago, Chile
+### Python
 
-- **Python Programming 2025**  
-  University of Helsinki (MOOC)
+- Python
+- Pandas
+- Automatización
+- Procesamiento de datos
 
-- **Desarrollo Java (en curso)**  
-  Generation Chile
+### AI Engineering
 
----
-
-## 🌍 Idiomas
-
-- Español — Nativo  
-- Inglés — Intermedio  
-
----
-
-## 📊 Intereses
-
-- Desarrollo de software  
-- Tecnología  
-- Análisis de datos  
-- Gestión de proyectos  
-- Inversiones
-- Economía  
+- Spec-Driven Development (SDD)
+- Prompt Engineering
+- Context Engineering
+- Harness Engineering
+- Loop Engineering
+- Model Context Protocol (MCP)
+- OpenCode
 
 ---
 
-## ⚡ Sobre mí
+# 💼 Proyectos Destacados
 
-Soy un profesional autodidacta, orientado a resultados y mejora continua. A lo largo de mi carrera he desarrollado una fuerte capacidad para liderar proyectos, resolver problemas técnicos y trabajar en entornos exigentes, combinando visión operativa con ejecución práctica.
+## 🏡 Horizonte Inmobiliario
 
-Actualmente estoy en proceso de transición hacia el desarrollo de software, integrando mi experiencia en ingeniería y gestión con nuevas habilidades en programación, con el objetivo de construir soluciones eficientes y escalables.
+Plataforma inmobiliaria Full Stack desarrollada con Java, Spring Boot, React y PostgreSQL.
 
-Además, estudio **swing trading** como una forma de fortalecer mi pensamiento analítico, la toma de decisiones basada en datos y la gestión del riesgo, habilidades que también aplico en el ámbito tecnológico y profesional.
+### Características
 
-Me caracterizo por la disciplina, la constancia y la capacidad de aprender de forma autónoma, buscando siempre mejorar y adaptarme a nuevos desafíos.
+- Gestión de propiedades
+- APIs REST
+- Autenticación
+- Cloudinary
+- Telegram
+- Docker
+- Render
+- Vercel
+- Neon
+
+🔗 https://www.horizonteinmobiliario.cl
+
+---
+
+## 🛒 My Favorite Rug
+
+Plataforma E-Commerce desarrollada con Java + Spring Boot + React.
+
+### Características
+
+- Catálogo
+- Carrito
+- Pedidos
+- Flow
+- PayPal
+- Resend
+- EmailJS
+- i18n
+
+🔗 https://www.myfavoriterug.com
+
+---
+
+# 🎓 Formación
+
+- Java Full Stack Developer — Generation Chile
+- Ingeniería de Software con IA (SDD) — BIG School
+- Java Programming MOOC — University of Helsinki
+- Python Programming MOOC — University of Helsinki
+- Técnico de Nivel Superior en Telecomunicaciones — INACAP
+
+---
+
+# 💡 Actualmente
+
+Actualmente me encuentro desarrollando productos Full Stack, profundizando en el ecosistema Java y explorando flujos modernos de desarrollo AI-First mediante OpenCode, agentes de IA y Spec-Driven Development.
+
+---
+
+# 📫 Contacto
+
+LinkedIn
+
+https://linkedin.com/in/fernandocuevasmunoz
+
+Portfolio
+
+https://www.horizonteinmobiliario.cl
+
+GitHub
+
+https://github.com/FernandoCuevasMunoz
